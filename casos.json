@@ -879,5 +879,23 @@
     "estado": "Querella del CDE acogida a trámite por el 4° Juzgado de Garantía de Santiago (noviembre 2026); será remitida a la Fiscalía Oriente para decidir formalización; sin imputados formalizados",
     "fuente": "https://www.24horas.cl/informe-especial/codigo/cde-se-querella-municipalidad-de-las-condes-corrupcion-luminarias",
     "vigente": true
+  },
+  {
+    "id": "carabinero-tarjetas-concepcion",
+    "nombre": "Caso Tarjetas de Detenidos (Primera Comisaría de Concepción)",
+    "anio": 2026,
+    "tipo": "Uso fraudulento de tarjetas bancarias / fraude informático / abuso de poder",
+    "categoria": "corrupcion",
+    "sector": "institucional",
+    "partidos": [
+      "Carabineros"
+    ],
+    "involucrados": [
+      "Carabinero no identificado (Primera Comisaría de Concepción)"
+    ],
+    "resumen": "Un funcionario de Carabineros de la Primera Comisaría de Concepción (Región del Biobío), cuya identidad no fue difundida, fue detenido y formalizado por sustraer tarjetas bancarias y especies de valor —anillos, aros— a personas que quedaban bajo su custodia como detenidas en el cuartel. Según el fiscal Patricio Aravena, descifraba las claves de las tarjetas a partir de las fechas de nacimiento de los propios detenidos o de sus familiares, datos que en ocasiones habría obtenido consultando bases de datos confidenciales de la propia institución. Con esa información retiraba dinero en cajeros automáticos cercanos y realizaba giros y compras —en al menos una ocasión por $400.000—, en ciertos casos vistiendo su uniforme institucional, lo que la Fiscalía consideró un agravante al estar en ejercicio de funciones policiales. Cámaras de seguridad de un servicentro lo registraron retirando dinero y comprando con tarjetas sustraídas. La investigación se originó por la querella de una víctima y una denuncia interna de la propia institución, y fue desarrollada junto a la Sección de Asuntos Internos de Carabineros (Saicar) y el Departamento de Asuntos Internos, que continúan indagando si existen más víctimas: en su casillero se encontraron joyas y comprobantes de transacciones que podrían vincularlo a otros casos similares —entre ellos un robo de octubre—, y en su vehículo particular se halló la tarjeta de una víctima que no le fue devuelta al ser liberada. El 13 de diciembre de 2026 Carabineros confirmó su destitución; el general jefe de la Zona del Biobío, Cristian González, señaló que Asuntos Internos logró su detención y expulsión, siendo puesto a disposición de los tribunales. El tribunal decretó arresto domiciliario como medida cautelar y la institución instruyó un sumario administrativo.",
+    "estado": "Formalizado por uso fraudulento de tarjetas bancarias y fraude informático; en arresto domiciliario; dado de baja de Carabineros (13 de diciembre de 2026); sumario administrativo e investigación por otras posibles víctimas en curso",
+    "fuente": "https://www.t13.cl/noticia/nacional/desvinculan-carabinero-sustraia-tarjetas-detenidos-metodo-utilizaba-para-sacarl-13-12-2026",
+    "vigente": true
   }
 ]
